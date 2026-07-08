@@ -1,0 +1,8 @@
+# Machine-refreshed layers regenerate; don't version them once you're using the system live.
+# (Commented out in the template so the folder structure is visible. Uncomment for real use.)
+# */data/*.json
+
+.env
+.env.*
+.DS_Store
+Thumbs.db
