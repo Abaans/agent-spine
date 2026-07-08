@@ -1,11 +1,11 @@
 # agent-spine
 
-**A file-first personal operating system for coding agents.**
+**A SPINE for coding agents.**
 
 agent-spine is a scaffold for running your life and work through AI coding agents (Claude Code,
 Codex, Gemini CLI, Cursor — any of them) with **plain files as the only state**. No database, no
 plugin lock-in, no per-agent config drift. One `AGENTS.md` is the contract; every agent reads the
-same skills, the same memory, the same typed objects.
+same skills, the same memory, the same typed objects. This is a file-first personal operating system.
 
 ## Why
 
